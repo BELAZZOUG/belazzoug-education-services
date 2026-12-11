@@ -1,0 +1,1 @@
+/** @type {import('next').NextConfig} */\nconst nextConfig = { experimental: {} };\nexport default nextConfig;\n
