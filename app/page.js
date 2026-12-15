@@ -1,4 +1,3 @@
-
 export default function Home() {
   return (
     <main
@@ -19,21 +18,11 @@ export default function Home() {
 
       <h2>Welcome to our platform</h2>
 
-      <p>
-        Languages • Education • Professional Training
-      </p>
+      <p>Languages - Education - Professional Services</p>
 
-      <p>
-        Notre plateforme est en cours de préparation.
-      </p>
+      <p>Notre plateforme est en cours de préparation.</p>
 
       <p>École Belazzoug - Bordj Bou Arréridj</p>
-    </main>
-  );
-}
-
-      <p>Languages • Education • Professional Services</p>
-      <p>Notre plateforme est en cours de préparation.</p>
     </main>
   );
 }
